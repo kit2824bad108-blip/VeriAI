@@ -1,0 +1,8 @@
+{
+  "notice": "Illustrative local registry for development. Not an authoritative issuer directory.",
+  "issuers": [
+    {"code": "FIRE-PUNE", "name": "Pune Fire Service Department (illustrative)"},
+    {"code": "REG-SOCIETIES-MH", "name": "Registrar of Societies, Maharashtra (illustrative)"},
+    {"code": "MUNI-BLD-NAGPUR", "name": "Nagpur Municipal Corporation Building Department (illustrative)"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00162",
+  "application_id": "APP-0024",
+  "category": "FIRE_SAFETY_CERT",
+  "scenario": "duplicate_documents",
+  "quality_tier": "scan_poor",
+  "file": "datasets/raw/DOC-00162.pdf",
+  "sha256": "06cc8267c43a15aff35116f96cbe75f03476748d807009e0f94660c98cdad980",
+  "fields": {
+    "institution_name": "Zeta College of Commerce",
+    "certificate_number": "FSC/2025/0162",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FIRE SAFETY CERTIFICATE\nName of the Institution: Zeta College of Commerce\nAddress: 31 Civil Lines, Jaipur\nCertificate No: FSC/2025/0162\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nNo Objection Certificate\nFire Service Department\nFire fighting installation verified under the National Building Code 2016\nFire extinguisher refill records inspected\nReference: APP-0024"
+}

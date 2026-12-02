@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00296",
+  "application_id": "APP-0043",
+  "category": "FIRE_SAFETY_CERT",
+  "scenario": "unreadable_scan",
+  "quality_tier": "scan_clean",
+  "file": "datasets/raw/DOC-00296.pdf",
+  "sha256": "fa427ecc000c0212702faa2183e10ab494b6b813b6865ef1c678c4ab3ceb32b7",
+  "fields": {
+    "institution_name": "Alpha Institute of Technology",
+    "certificate_number": "FSC/2025/0296",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FIRE SAFETY CERTIFICATE\nName of the Institution: Alpha Institute of Technology\nAddress: 12 College Road, Pune\nCertificate No: FSC/2025/0296\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nNo Objection Certificate\nFire Service Department\nFire fighting installation verified under the National Building Code 2016\nFire extinguisher refill records inspected\nReference: APP-0043"
+}

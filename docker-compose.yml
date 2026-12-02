@@ -1,0 +1,49 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: veriai
+      POSTGRES_PASSWORD: veriai_local_only
+      POSTGRES_DB: veriai
+    volumes:
+      - veriai_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U veriai -d veriai"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  api:
+    build: .
+    environment:
+      ENVIRONMENT: production
+      # Override before any shared deployment: docker compose reads .env.
+      SECRET_KEY: ${SECRET_KEY:?set SECRET_KEY in .env before starting}
+      DATABASE_URL: postgresql+psycopg://veriai:veriai_local_only@db:5432/veriai
+      STORAGE_ROOT: /app/storage
+      AUTO_CREATE_TABLES: "false"
+      PIPELINE_WORKERS: "2"
+      PIPELINE_SYNC: "false"
+      CORS_ORIGINS: http://localhost:8080
+      MAX_UPLOAD_MB: "25"
+      RATE_LIMIT_PER_MINUTE: "240"
+    volumes:
+      - veriai_storage:/app/storage
+    depends_on:
+      db:
+        condition: service_healthy
+    expose:
+      - "8000"
+
+  web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+
+volumes:
+  veriai_pgdata:
+  veriai_storage:

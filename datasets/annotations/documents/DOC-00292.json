@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00292",
+  "application_id": "APP-0042",
+  "category": "AFFIDAVIT",
+  "scenario": "duplicate_documents",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00292.pdf",
+  "sha256": "e1e482ee6474e42eed21adb1d11aba95334c00ad2cc0d1ea4a9308717960736f",
+  "fields": {
+    "institution_name": "Zeta College of Commerce",
+    "certificate_number": "AFF/2025/0292",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "AFFIDAVIT\nName of the Institution: Zeta College of Commerce\nAddress: 31 Civil Lines, Jaipur\nCertificate No: AFF/2025/0292\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nI solemnly affirm that the particulars furnished are true to the best of my knowledge\nDeponent: Registrar\nBefore me, Notary Public\nSworn for Zeta College of Commerce\nReference: APP-0042"
+}

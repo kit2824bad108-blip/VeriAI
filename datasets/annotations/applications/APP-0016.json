@@ -1,0 +1,24 @@
+{
+  "application_id": "APP-0016",
+  "scenario": "unreadable_scan",
+  "institution_name": "Delta Polytechnic",
+  "institution_code": "DELTA-004",
+  "address": "203 Industrial Estate, Surat",
+  "state": "Gujarat",
+  "application_type": "EXTENSION_OF_APPROVAL",
+  "academic_year": "2026-27",
+  "reference_date": "2026-12-02",
+  "documents": [
+    "DOC-00106",
+    "DOC-00107",
+    "DOC-00108",
+    "DOC-00109",
+    "DOC-00110",
+    "DOC-00111",
+    "DOC-00112"
+  ],
+  "expected_findings": [
+    "consistency.missing_fields",
+    "ocr.low_readability"
+  ]
+}

@@ -1,0 +1,22 @@
+
+> veriai-frontend@0.1.0 test
+> vitest run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Home/.config/freebuff-desktop/local-projects/3b552c70-3e62-4814-bf6a-ed7c6109eb3a/frontend[39m
+
+ [32m✓[39m src/test/Badges.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[90m 32[2mms[22m[39m
+ [32m✓[39m src/test/Pagination.test.tsx [2m([22m[2m2 tests[22m[2m)[22m[90m 103[2mms[22m[39m
+[90mstderr[2m | src/test/Login.test.tsx[2m > [22m[2mlogin page[2m > [22m[2msubmits credentials through the API client
+[22m[39m⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ [32m✓[39m src/test/Login.test.tsx [2m([22m[2m2 tests[22m[2m)[22m[33m 1466[2mms[22m[39m
+   [33m[2m✓[22m[39m login page[2m > [22msubmits credentials through the API client [33m800[2mms[22m[39m
+   [33m[2m✓[22m[39m login page[2m > [22mshows the API error message when sign-in fails [33m664[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m3 passed[39m[22m[90m (3)[39m
+[2m      Tests [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m   Start at [22m 10:58:33
+[2m   Duration [22m 3.05s[2m (transform 137ms, setup 324ms, collect 627ms, tests 1.60s, environment 1.84s, prepare 841ms)[22m
+

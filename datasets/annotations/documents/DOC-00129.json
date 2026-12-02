@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00129",
+  "application_id": "APP-0019",
+  "category": "FACULTY_RECORD",
+  "scenario": "valid",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00129.pdf",
+  "sha256": "2b67a0e22c8543a2ca732ed4061516597163c4f4b351669f1bd8f03a28b864b1",
+  "fields": {
+    "institution_name": "Alpha Institute of Technology",
+    "certificate_number": "FAC/2025/0129",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FACULTY RECORD\nName of the Institution: Alpha Institute of Technology\nAddress: 12 College Road, Pune\nCertificate No: FAC/2025/0129\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nTeaching Staff List\nProfessor 4, Associate Professor 6, Assistant Professor 8\nStudent Faculty Ratio 1:15\nTotal Faculty: 18\nReference: APP-0019"
+}

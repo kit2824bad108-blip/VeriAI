@@ -1,0 +1,23 @@
+{
+  "application_id": "APP-0036",
+  "scenario": "tampered_image",
+  "institution_name": "Zeta College of Commerce",
+  "institution_code": "ZETA-006",
+  "address": "31 Civil Lines, Jaipur",
+  "state": "Rajasthan",
+  "application_type": "EXTENSION_OF_APPROVAL",
+  "academic_year": "2026-27",
+  "reference_date": "2026-12-02",
+  "documents": [
+    "DOC-00246",
+    "DOC-00247",
+    "DOC-00248",
+    "DOC-00249",
+    "DOC-00250",
+    "DOC-00251",
+    "DOC-00252"
+  ],
+  "expected_findings": [
+    "metadata.image_tamper"
+  ]
+}

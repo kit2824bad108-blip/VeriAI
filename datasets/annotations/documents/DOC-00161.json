@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00161",
+  "application_id": "APP-0024",
+  "category": "INSTITUTIONAL_REGISTRATION",
+  "scenario": "duplicate_documents",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00161.pdf",
+  "sha256": "6e620d2df1d0111b58aa4b03ebdb3b4db2a7d9e21264c2c0eca40992483371ed",
+  "fields": {
+    "institution_name": "Zeta College of Commerce",
+    "certificate_number": "REG/2025/0161",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "CERTIFICATE OF REGISTRATION\nName of the Institution: Zeta College of Commerce\nAddress: 31 Civil Lines, Jaipur\nCertificate No: REG/2025/0161\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nRegistrar of Societies\nRegistered under the Societies Registration Act\nPAN: AAATA1234C\nRegistration Number: REG/2025/0001\nReference: APP-0024"
+}

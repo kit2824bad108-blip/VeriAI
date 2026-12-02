@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00229",
+  "application_id": "APP-0033",
+  "category": "AFFIDAVIT",
+  "scenario": "duplicate_documents",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00229.pdf",
+  "sha256": "e3981d328c2fcddb2ff5b8fc39133c44fc5b20c6f6ff2db7844333b694205475",
+  "fields": {
+    "institution_name": "Gamma Institute of Science",
+    "certificate_number": "AFF/2025/0229",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "AFFIDAVIT\nName of the Institution: Gamma Institute of Science\nAddress: 7 University Avenue, Nagpur\nCertificate No: AFF/2025/0229\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nI solemnly affirm that the particulars furnished are true to the best of my knowledge\nDeponent: Registrar\nBefore me, Notary Public\nSworn for Gamma Institute of Science\nReference: APP-0033"
+}

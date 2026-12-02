@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00115",
+  "application_id": "APP-0017",
+  "category": "FACULTY_RECORD",
+  "scenario": "suspicious_pdf_metadata",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00115.pdf",
+  "sha256": "7936c99f0a21a3e5e90bc88ee0752e14ad12b38a9e85e088913ce784499ac987",
+  "fields": {
+    "institution_name": "Epsilon Institute of Management",
+    "certificate_number": "FAC/2025/0115",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FACULTY RECORD\nName of the Institution: Epsilon Institute of Management\nAddress: 9 Residency Road, Bengaluru\nCertificate No: FAC/2025/0115\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nTeaching Staff List\nProfessor 4, Associate Professor 6, Assistant Professor 8\nStudent Faculty Ratio 1:15\nTotal Faculty: 18\nReference: APP-0017"
+}

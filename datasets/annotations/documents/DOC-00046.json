@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00046",
+  "application_id": "APP-0007",
+  "category": "INFRASTRUCTURE_CERT",
+  "scenario": "unreadable_scan",
+  "quality_tier": "unreadable",
+  "file": "datasets/raw/DOC-00046.pdf",
+  "sha256": "6e96a7f03f6cacd8280d4790b47ac371cdff2ffcd15755e572674cf1ce065937",
+  "fields": {
+    "institution_name": "Alpha Institute of Technology",
+    "certificate_number": "INF/2025/0046",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 13,
+  "reference_text": "INFRASTRUCTURE CERTIFICATE\nName of the Institution: Alpha Institute of Technology\nAddress: 12 College Road, Pune\nCertificate No: INF/2025/0046\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nLaboratory and Workshop facilities\nLibrary with 12000 volumes\nComputer Centre with 120 systems\nSanctioned intake 360 students\nTotal Faculty: 18\nReference: APP-0007"
+}

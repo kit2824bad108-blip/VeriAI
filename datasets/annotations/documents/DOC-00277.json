@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00277",
+  "application_id": "APP-0040",
+  "category": "BUILDING_RECORD",
+  "scenario": "institution_name_mismatch",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00277.pdf",
+  "sha256": "2d29f4dd566d8130fcafcc3d1ed21056a721a0405f1630c27f42ab193251dfa8",
+  "fields": {
+    "institution_name": "Alpha Institute of Technology",
+    "certificate_number": "BLD/2025/0277",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "BUILDING RECORD\nName of the Institution: Alpha Institute of Technology\nAddress: 203 Industrial Estate, Surat\nCertificate No: BLD/2025/0277\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nSanctioned Plan approved by Municipal Corporation\nBuilt up area 8500 sq m\nFloor plan enclosed\nStorey G+4\nReference: APP-0040"
+}

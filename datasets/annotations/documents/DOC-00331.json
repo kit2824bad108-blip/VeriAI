@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00331",
+  "application_id": "APP-0048",
+  "category": "FACULTY_RECORD",
+  "scenario": "expired_certificate",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00331.pdf",
+  "sha256": "ffc87f071f4f6f5e74f56f3e4425cc0bedf063b32d17f48de186e1248ad1d010",
+  "fields": {
+    "institution_name": "Zeta College of Commerce",
+    "certificate_number": "FAC/2025/0331",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FACULTY RECORD\nName of the Institution: Zeta College of Commerce\nAddress: 31 Civil Lines, Jaipur\nCertificate No: FAC/2025/0331\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nTeaching Staff List\nProfessor 4, Associate Professor 6, Assistant Professor 8\nStudent Faculty Ratio 1:15\nTotal Faculty: 18\nReference: APP-0048"
+}

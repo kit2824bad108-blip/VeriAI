@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00008",
+  "application_id": "APP-0002",
+  "category": "INSTITUTIONAL_REGISTRATION",
+  "scenario": "missing_document",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00008.pdf",
+  "sha256": "6246185515b39c03a1c025dee1dd1eb738872fa56cec0f7ebf473080f69cbf93",
+  "fields": {
+    "institution_name": "Beta College of Engineering",
+    "certificate_number": "REG/2025/0008",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "CERTIFICATE OF REGISTRATION\nName of the Institution: Beta College of Engineering\nAddress: 44 Station Road, Nashik\nCertificate No: REG/2025/0008\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nRegistrar of Societies\nRegistered under the Societies Registration Act\nPAN: AAATA1234C\nRegistration Number: REG/2025/0001\nReference: APP-0002"
+}

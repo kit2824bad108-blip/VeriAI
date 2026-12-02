@@ -1,0 +1,23 @@
+{
+  "application_id": "APP-0045",
+  "scenario": "tampered_image",
+  "institution_name": "Gamma Institute of Science",
+  "institution_code": "GAMMA-003",
+  "address": "7 University Avenue, Nagpur",
+  "state": "Maharashtra",
+  "application_type": "EXTENSION_OF_APPROVAL",
+  "academic_year": "2026-27",
+  "reference_date": "2026-12-02",
+  "documents": [
+    "DOC-00309",
+    "DOC-00310",
+    "DOC-00311",
+    "DOC-00312",
+    "DOC-00313",
+    "DOC-00314",
+    "DOC-00315"
+  ],
+  "expected_findings": [
+    "metadata.image_tamper"
+  ]
+}

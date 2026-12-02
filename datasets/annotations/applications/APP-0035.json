@@ -1,0 +1,23 @@
+{
+  "application_id": "APP-0035",
+  "scenario": "suspicious_pdf_metadata",
+  "institution_name": "Epsilon Institute of Management",
+  "institution_code": "EPS-005",
+  "address": "9 Residency Road, Bengaluru",
+  "state": "Karnataka",
+  "application_type": "EXTENSION_OF_APPROVAL",
+  "academic_year": "2026-27",
+  "reference_date": "2026-12-02",
+  "documents": [
+    "DOC-00239",
+    "DOC-00240",
+    "DOC-00241",
+    "DOC-00242",
+    "DOC-00243",
+    "DOC-00244",
+    "DOC-00245"
+  ],
+  "expected_findings": [
+    "metadata.anomaly"
+  ]
+}

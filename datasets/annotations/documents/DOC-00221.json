@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00221",
+  "application_id": "APP-0032",
+  "category": "BUILDING_RECORD",
+  "scenario": "inconsistent_dates",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00221.pdf",
+  "sha256": "eb07309bda0f52bed0f729d28e4402e7ce3c22fe2a7f47ddb54d16ef17c6ea27",
+  "fields": {
+    "institution_name": "Beta College of Engineering",
+    "certificate_number": "BLD/2025/0221",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "BUILDING RECORD\nName of the Institution: Beta College of Engineering\nAddress: 44 Station Road, Nashik\nCertificate No: BLD/2025/0221\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nSanctioned Plan approved by Municipal Corporation\nBuilt up area 8500 sq m\nFloor plan enclosed\nStorey G+4\nReference: APP-0032"
+}

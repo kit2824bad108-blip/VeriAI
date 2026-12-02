@@ -1,0 +1,21 @@
+{
+  "application_id": "APP-0037",
+  "scenario": "valid",
+  "institution_name": "Alpha Institute of Technology",
+  "institution_code": "ALPHA-001",
+  "address": "12 College Road, Pune",
+  "state": "Maharashtra",
+  "application_type": "EXTENSION_OF_APPROVAL",
+  "academic_year": "2026-27",
+  "reference_date": "2026-12-02",
+  "documents": [
+    "DOC-00253",
+    "DOC-00254",
+    "DOC-00255",
+    "DOC-00256",
+    "DOC-00257",
+    "DOC-00258",
+    "DOC-00259"
+  ],
+  "expected_findings": []
+}

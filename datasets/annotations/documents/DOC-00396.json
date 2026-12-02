@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00396",
+  "application_id": "APP-0057",
+  "category": "BUILDING_RECORD",
+  "scenario": "expired_certificate",
+  "quality_tier": "scan_clean",
+  "file": "datasets/raw/DOC-00396.pdf",
+  "sha256": "c2cc6c044e8ca942d400f4b630f533b58cfa0971d70160a643b976a21f7df297",
+  "fields": {
+    "institution_name": "Gamma Institute of Science",
+    "certificate_number": "BLD/2025/0396",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "BUILDING RECORD\nName of the Institution: Gamma Institute of Science\nAddress: 7 University Avenue, Nagpur\nCertificate No: BLD/2025/0396\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nSanctioned Plan approved by Municipal Corporation\nBuilt up area 8500 sq m\nFloor plan enclosed\nStorey G+4\nReference: APP-0057"
+}

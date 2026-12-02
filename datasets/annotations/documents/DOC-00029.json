@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00029",
+  "application_id": "APP-0005",
+  "category": "FIRE_SAFETY_CERT",
+  "scenario": "inconsistent_dates",
+  "quality_tier": "scan_clean",
+  "file": "datasets/raw/DOC-00029.pdf",
+  "sha256": "aec57a65d8be863d4a4b9d983d3c8cef4f850dd0529acce8e1344e1c288e2e2c",
+  "fields": {
+    "institution_name": "Epsilon Institute of Management",
+    "certificate_number": "FSC/2025/0029",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FIRE SAFETY CERTIFICATE\nName of the Institution: Epsilon Institute of Management\nAddress: 9 Residency Road, Bengaluru\nCertificate No: FSC/2025/0029\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nNo Objection Certificate\nFire Service Department\nFire fighting installation verified under the National Building Code 2016\nFire extinguisher refill records inspected\nReference: APP-0005"
+}

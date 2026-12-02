@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00264",
+  "application_id": "APP-0038",
+  "category": "AFFIDAVIT",
+  "scenario": "missing_document",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00264.pdf",
+  "sha256": "56e01038c78d3e6e02ff88db2aa24637a20c7d83af81632f840e7553a6a3c716",
+  "fields": {
+    "institution_name": "Beta College of Engineering",
+    "certificate_number": "AFF/2025/0264",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "AFFIDAVIT\nName of the Institution: Beta College of Engineering\nAddress: 44 Station Road, Nashik\nCertificate No: AFF/2025/0264\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nI solemnly affirm that the particulars furnished are true to the best of my knowledge\nDeponent: Registrar\nBefore me, Notary Public\nSworn for Beta College of Engineering\nReference: APP-0038"
+}

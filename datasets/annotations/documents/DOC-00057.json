@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00057",
+  "application_id": "APP-0009",
+  "category": "INSTITUTIONAL_REGISTRATION",
+  "scenario": "tampered_image",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00057.pdf",
+  "sha256": "e2781b0d22c8d1b14df1c253c4229e1d6ab8c08b5057c12c42f77452ca87428d",
+  "fields": {
+    "institution_name": "Gamma Institute of Science",
+    "certificate_number": "REG/2025/0057",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "CERTIFICATE OF REGISTRATION\nName of the Institution: Gamma Institute of Science\nAddress: 7 University Avenue, Nagpur\nCertificate No: REG/2025/0057\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nRegistrar of Societies\nRegistered under the Societies Registration Act\nPAN: AAATA1234C\nRegistration Number: REG/2025/0001\nReference: APP-0009"
+}

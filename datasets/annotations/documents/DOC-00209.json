@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00209",
+  "application_id": "APP-0030",
+  "category": "FINANCIAL_RECORD",
+  "scenario": "expired_certificate",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00209.pdf",
+  "sha256": "f4028469b1413782504a637f3b9c650a11eb0a7664c3e76de75b34592e2d0a85",
+  "fields": {
+    "institution_name": "Zeta College of Commerce",
+    "certificate_number": "FIN/2025/0209",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 13,
+  "reference_text": "FINANCIAL RECORD\nName of the Institution: Zeta College of Commerce\nAddress: 31 Civil Lines, Jaipur\nCertificate No: FIN/2025/0209\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nAudited Balance Sheet\nFinancial Year 2025-26\nChartered Accountant: M/s Rao and Associates\nNet worth Rs 4.5 crore\nStatement of income and expenditure enclosed\nReference: APP-0030"
+}

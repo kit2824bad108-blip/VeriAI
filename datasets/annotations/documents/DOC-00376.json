@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00376",
+  "application_id": "APP-0054",
+  "category": "BUILDING_RECORD",
+  "scenario": "tampered_image",
+  "quality_tier": "scan_tampered",
+  "file": "datasets/raw/DOC-00376.pdf",
+  "sha256": "4601076db37528315051ad78f21ed6b304ec0f9e9469b4448f027c0e500dd2d0",
+  "fields": {
+    "institution_name": "Zeta College of Commerce",
+    "certificate_number": "BLD/2025/0376",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": true,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "BUILDING RECORD\nName of the Institution: Zeta College of Commerce\nAddress: 31 Civil Lines, Jaipur\nCertificate No: BLD/2025/0376\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nSanctioned Plan approved by Municipal Corporation\nBuilt up area 8500 sq m\nFloor plan enclosed\nStorey G+4\nReference: APP-0054"
+}

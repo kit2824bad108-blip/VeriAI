@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00107",
+  "application_id": "APP-0016",
+  "category": "FIRE_SAFETY_CERT",
+  "scenario": "unreadable_scan",
+  "quality_tier": "scan_poor",
+  "file": "datasets/raw/DOC-00107.pdf",
+  "sha256": "c5db138ef65f820358dce23914e38320568acc0903af936960d203b14241dfab",
+  "fields": {
+    "institution_name": "Delta Polytechnic",
+    "certificate_number": "FSC/2025/0107",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FIRE SAFETY CERTIFICATE\nName of the Institution: Delta Polytechnic\nAddress: 203 Industrial Estate, Surat\nCertificate No: FSC/2025/0107\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nNo Objection Certificate\nFire Service Department\nFire fighting installation verified under the National Building Code 2016\nFire extinguisher refill records inspected\nReference: APP-0016"
+}

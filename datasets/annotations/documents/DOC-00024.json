@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00024",
+  "application_id": "APP-0004",
+  "category": "INFRASTRUCTURE_CERT",
+  "scenario": "institution_name_mismatch",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00024.pdf",
+  "sha256": "f46bf78cb1d4f2e2d2c86d39d80ab6e951adfaa9a70da03497936631899091c0",
+  "fields": {
+    "institution_name": "Delta Polytechnic",
+    "certificate_number": "INF/2025/0024",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 13,
+  "reference_text": "INFRASTRUCTURE CERTIFICATE\nName of the Institution: Delta Polytechnic\nAddress: 203 Industrial Estate, Surat\nCertificate No: INF/2025/0024\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nLaboratory and Workshop facilities\nLibrary with 12000 volumes\nComputer Centre with 120 systems\nSanctioned intake 360 students\nTotal Faculty: 18\nReference: APP-0004"
+}

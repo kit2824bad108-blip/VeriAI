@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00285",
+  "application_id": "APP-0041",
+  "category": "AFFIDAVIT",
+  "scenario": "inconsistent_dates",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00285.pdf",
+  "sha256": "21cf3b567f8218c60e926d96f0c135b02e10a97afecc23e6482fe304c2905cdb",
+  "fields": {
+    "institution_name": "Epsilon Institute of Management",
+    "certificate_number": "AFF/2025/0285",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "AFFIDAVIT\nName of the Institution: Epsilon Institute of Management\nAddress: 9 Residency Road, Bengaluru\nCertificate No: AFF/2025/0285\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nI solemnly affirm that the particulars furnished are true to the best of my knowledge\nDeponent: Registrar\nBefore me, Notary Public\nSworn for Epsilon Institute of Management\nReference: APP-0041"
+}

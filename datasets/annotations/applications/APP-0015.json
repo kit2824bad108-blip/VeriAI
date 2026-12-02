@@ -1,0 +1,24 @@
+{
+  "application_id": "APP-0015",
+  "scenario": "duplicate_documents",
+  "institution_name": "Gamma Institute of Science",
+  "institution_code": "GAMMA-003",
+  "address": "7 University Avenue, Nagpur",
+  "state": "Maharashtra",
+  "application_type": "EXTENSION_OF_APPROVAL",
+  "academic_year": "2026-27",
+  "reference_date": "2026-12-02",
+  "documents": [
+    "DOC-00098",
+    "DOC-00099",
+    "DOC-00100",
+    "DOC-00101",
+    "DOC-00102",
+    "DOC-00103",
+    "DOC-00104",
+    "DOC-00105"
+  ],
+  "expected_findings": [
+    "duplicate.exact"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00245",
+  "application_id": "APP-0035",
+  "category": "FINANCIAL_RECORD",
+  "scenario": "suspicious_pdf_metadata",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00245.pdf",
+  "sha256": "74c874bc05e30ad5454793de27f22f4a18818da7d59a79e0db5fa9f87fd69a7f",
+  "fields": {
+    "institution_name": "Epsilon Institute of Management",
+    "certificate_number": "FIN/2025/0245",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": true,
+  "missing_expected": false,
+  "text_lines": 13,
+  "reference_text": "FINANCIAL RECORD\nName of the Institution: Epsilon Institute of Management\nAddress: 9 Residency Road, Bengaluru\nCertificate No: FIN/2025/0245\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nAudited Balance Sheet\nFinancial Year 2025-26\nChartered Accountant: M/s Rao and Associates\nNet worth Rs 4.5 crore\nStatement of income and expenditure enclosed\nReference: APP-0035"
+}

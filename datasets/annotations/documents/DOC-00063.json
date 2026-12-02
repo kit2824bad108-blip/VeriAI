@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00063",
+  "application_id": "APP-0009",
+  "category": "FINANCIAL_RECORD",
+  "scenario": "tampered_image",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00063.pdf",
+  "sha256": "4176c8d7e22e607e8e4f69c0b8e7982b829bed14f45b5e5c6e08943b9653513b",
+  "fields": {
+    "institution_name": "Gamma Institute of Science",
+    "certificate_number": "FIN/2025/0063",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 13,
+  "reference_text": "FINANCIAL RECORD\nName of the Institution: Gamma Institute of Science\nAddress: 7 University Avenue, Nagpur\nCertificate No: FIN/2025/0063\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nAudited Balance Sheet\nFinancial Year 2025-26\nChartered Accountant: M/s Rao and Associates\nNet worth Rs 4.5 crore\nStatement of income and expenditure enclosed\nReference: APP-0009"
+}

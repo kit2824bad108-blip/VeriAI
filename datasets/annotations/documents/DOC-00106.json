@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00106",
+  "application_id": "APP-0016",
+  "category": "INSTITUTIONAL_REGISTRATION",
+  "scenario": "unreadable_scan",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00106.pdf",
+  "sha256": "b378acdc5c45f4f465bc3b85e12206e4ebb22c902d104fcf695961084046fa58",
+  "fields": {
+    "institution_name": "Delta Polytechnic",
+    "certificate_number": "REG/2025/0106",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "CERTIFICATE OF REGISTRATION\nName of the Institution: Delta Polytechnic\nAddress: 203 Industrial Estate, Surat\nCertificate No: REG/2025/0106\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nRegistrar of Societies\nRegistered under the Societies Registration Act\nPAN: AAATA1234C\nRegistration Number: REG/2025/0001\nReference: APP-0016"
+}

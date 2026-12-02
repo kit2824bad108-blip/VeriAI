@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00352",
+  "application_id": "APP-0051",
+  "category": "FACULTY_RECORD",
+  "scenario": "duplicate_documents",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00352.pdf",
+  "sha256": "0094cee6cc82a4f14bcafed9d630b83044d9ff38e8922c67cf94628a1b7ddab1",
+  "fields": {
+    "institution_name": "Gamma Institute of Science",
+    "certificate_number": "FAC/2025/0352",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FACULTY RECORD\nName of the Institution: Gamma Institute of Science\nAddress: 7 University Avenue, Nagpur\nCertificate No: FAC/2025/0352\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nTeaching Staff List\nProfessor 4, Associate Professor 6, Assistant Professor 8\nStudent Faculty Ratio 1:15\nTotal Faculty: 18\nReference: APP-0051"
+}

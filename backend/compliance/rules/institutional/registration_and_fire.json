@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "rules": [
+    {
+      "rule_key": "institutional_registration_required",
+      "category": "INSTITUTIONAL_REGISTRATION",
+      "title": "Institutional registration certificate is required",
+      "description": "The society or trust registration certificate for the applicant institution must be included.",
+      "severity": "CRITICAL",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {"type": "required_document", "document_category": "INSTITUTIONAL_REGISTRATION"}
+    },
+    {
+      "rule_key": "fire_safety_required",
+      "category": "FIRE_SAFETY_CERT",
+      "title": "Fire safety certificate is required",
+      "description": "A current fire safety certificate or no-objection certificate must be provided.",
+      "severity": "CRITICAL",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {"type": "required_document", "document_category": "FIRE_SAFETY_CERT"}
+    },
+    {
+      "rule_key": "fire_safety_current",
+      "category": "FIRE_SAFETY_CERT",
+      "title": "Fire safety certificate must be unexpired",
+      "description": "The fire safety certificate's stated validity must not have lapsed on the evaluation date.",
+      "severity": "CRITICAL",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {
+        "type": "document_validity",
+        "document_category": "FIRE_SAFETY_CERT",
+        "expiry_field": "expiry_date",
+        "min_valid_days": 0
+      }
+    },
+    {
+      "rule_key": "fire_safety_expiry_stated",
+      "category": "FIRE_SAFETY_CERT",
+      "title": "Fire safety certificate must state its validity",
+      "description": "A fire safety certificate without a readable validity date cannot be verified and is treated as deficient.",
+      "severity": "WARNING",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {
+        "type": "required_field",
+        "document_category": "FIRE_SAFETY_CERT",
+        "field": "expiry_date"
+      }
+    },
+    {
+      "rule_key": "institution_name_consistent",
+      "category": "INSTITUTIONAL_REGISTRATION",
+      "title": "Institution name must match across documents",
+      "description": "The institution name extracted from each document must match the registered institution name within the configured fuzzy threshold.",
+      "severity": "CRITICAL",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {
+        "type": "cross_document_match",
+        "field": "institution_name",
+        "min_similarity": 90,
+        "reference": "institution"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00395",
+  "application_id": "APP-0057",
+  "category": "INFRASTRUCTURE_CERT",
+  "scenario": "expired_certificate",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00395.pdf",
+  "sha256": "a5af026a0d2d27a4c9de22c686ef983d38b75c6b3e0a8f56ddb479c2106aa309",
+  "fields": {
+    "institution_name": "Gamma Institute of Science",
+    "certificate_number": "INF/2025/0395",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 13,
+  "reference_text": "INFRASTRUCTURE CERTIFICATE\nName of the Institution: Gamma Institute of Science\nAddress: 7 University Avenue, Nagpur\nCertificate No: INF/2025/0395\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nLaboratory and Workshop facilities\nLibrary with 12000 volumes\nComputer Centre with 120 systems\nSanctioned intake 360 students\nTotal Faculty: 18\nReference: APP-0057"
+}

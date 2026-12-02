@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00123",
+  "application_id": "APP-0018",
+  "category": "INFRASTRUCTURE_CERT",
+  "scenario": "tampered_image",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00123.pdf",
+  "sha256": "8c298493c958643c1efb83f0c4fd5570ec36e138caaa2938de01522cbdf6c056",
+  "fields": {
+    "institution_name": "Zeta College of Commerce",
+    "certificate_number": "INF/2025/0123",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 13,
+  "reference_text": "INFRASTRUCTURE CERTIFICATE\nName of the Institution: Zeta College of Commerce\nAddress: 31 Civil Lines, Jaipur\nCertificate No: INF/2025/0123\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nLaboratory and Workshop facilities\nLibrary with 12000 volumes\nComputer Centre with 120 systems\nSanctioned intake 360 students\nTotal Faculty: 18\nReference: APP-0018"
+}

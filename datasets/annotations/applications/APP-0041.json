@@ -1,0 +1,24 @@
+{
+  "application_id": "APP-0041",
+  "scenario": "inconsistent_dates",
+  "institution_name": "Epsilon Institute of Management",
+  "institution_code": "EPS-005",
+  "address": "9 Residency Road, Bengaluru",
+  "state": "Karnataka",
+  "application_type": "EXTENSION_OF_APPROVAL",
+  "academic_year": "2026-27",
+  "reference_date": "2026-12-02",
+  "documents": [
+    "DOC-00280",
+    "DOC-00281",
+    "DOC-00282",
+    "DOC-00283",
+    "DOC-00284",
+    "DOC-00285",
+    "DOC-00286"
+  ],
+  "expected_findings": [
+    "compliance.infrastructure_dates_ordered",
+    "consistency.expiry_before_issue"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00360",
+  "application_id": "APP-0052",
+  "category": "FACULTY_RECORD",
+  "scenario": "unreadable_scan",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00360.pdf",
+  "sha256": "28d04398d38fdfa1cd2fee01e8afd70a0948abddd00164185abc36118f425d4a",
+  "fields": {
+    "institution_name": "Delta Polytechnic",
+    "certificate_number": "FAC/2025/0360",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FACULTY RECORD\nName of the Institution: Delta Polytechnic\nAddress: 203 Industrial Estate, Surat\nCertificate No: FAC/2025/0360\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nTeaching Staff List\nProfessor 4, Associate Professor 6, Assistant Professor 8\nStudent Faculty Ratio 1:15\nTotal Faculty: 18\nReference: APP-0052"
+}

@@ -1,0 +1,23 @@
+{
+  "application_id": "APP-0026",
+  "scenario": "suspicious_pdf_metadata",
+  "institution_name": "Beta College of Engineering",
+  "institution_code": "BETA-002",
+  "address": "44 Station Road, Nashik",
+  "state": "Maharashtra",
+  "application_type": "EXTENSION_OF_APPROVAL",
+  "academic_year": "2026-27",
+  "reference_date": "2026-12-02",
+  "documents": [
+    "DOC-00176",
+    "DOC-00177",
+    "DOC-00178",
+    "DOC-00179",
+    "DOC-00180",
+    "DOC-00181",
+    "DOC-00182"
+  ],
+  "expected_findings": [
+    "metadata.anomaly"
+  ]
+}

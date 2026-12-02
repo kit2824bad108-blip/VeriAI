@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00399",
+  "application_id": "APP-0001",
+  "category": "INSTITUTIONAL_REGISTRATION",
+  "scenario": "valid",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00399.pdf",
+  "sha256": "4bf152fadc68c4963dd8bddd9ddd58ec3bf040152dfd62dcf28e7d4ffef6d24c",
+  "fields": {
+    "institution_name": "Alpha Institute of Technology",
+    "certificate_number": "REG/2025/0001",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": "DOC-00001",
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "CERTIFICATE OF REGISTRATION\nName of the Institution: Alpha Institute of Technology\nAddress: 12 College Road, Pune\nCertificate No: REG/2025/0001\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nRegistrar of Societies\nRegistered under the Societies Registration Act\nPAN: AAATA1234C\nRegistration Number: REG/2025/0001\nReference: APP-0001"
+}

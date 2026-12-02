@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "rules": [
+    {
+      "rule_key": "faculty_record_required",
+      "category": "FACULTY_RECORD",
+      "title": "Faculty record is required",
+      "description": "A faculty list or staffing record for the current academic session must be provided.",
+      "severity": "CRITICAL",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {"type": "required_document", "document_category": "FACULTY_RECORD"}
+    },
+    {
+      "rule_key": "faculty_count_stated",
+      "category": "FACULTY_RECORD",
+      "title": "Faculty record must state faculty strength",
+      "description": "The number of faculty members must be readable in the faculty record.",
+      "severity": "WARNING",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {
+        "type": "required_field",
+        "document_category": "FACULTY_RECORD",
+        "field": "faculty_count"
+      }
+    },
+    {
+      "rule_key": "faculty_minimum_strength",
+      "category": "FACULTY_RECORD",
+      "title": "Faculty strength must meet the configured minimum",
+      "description": "The stated faculty strength is compared with a threshold read from this rule file. The threshold is a configurable placeholder, not an official regulatory norm.",
+      "severity": "CRITICAL",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {
+        "type": "minimum_value",
+        "document_category": "FACULTY_RECORD",
+        "field": "faculty_count",
+        "min_value": 12,
+        "threshold_basis": "Configurable seed value for demonstration. Not an AICTE norm; replace this value in the rule file once authorized thresholds are available."
+      }
+    }
+  ]
+}

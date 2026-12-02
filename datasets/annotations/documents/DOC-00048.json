@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00048",
+  "application_id": "APP-0007",
+  "category": "AFFIDAVIT",
+  "scenario": "unreadable_scan",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00048.pdf",
+  "sha256": "75da040c28b4280b5db3cf50e803876ac3537be6799b5510aa530d591dcb4630",
+  "fields": {
+    "institution_name": "Alpha Institute of Technology",
+    "certificate_number": "AFF/2025/0048",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "AFFIDAVIT\nName of the Institution: Alpha Institute of Technology\nAddress: 12 College Road, Pune\nCertificate No: AFF/2025/0048\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nI solemnly affirm that the particulars furnished are true to the best of my knowledge\nDeponent: Registrar\nBefore me, Notary Public\nSworn for Alpha Institute of Technology\nReference: APP-0007"
+}

@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00383",
+  "application_id": "APP-0055",
+  "category": "BUILDING_RECORD",
+  "scenario": "valid",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00383.pdf",
+  "sha256": "1007859bd247fd5cd919bc8725014be933e4dcb1e458d7ca7a823ae9093bc41e",
+  "fields": {
+    "institution_name": "Alpha Institute of Technology",
+    "certificate_number": "BLD/2025/0383",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "BUILDING RECORD\nName of the Institution: Alpha Institute of Technology\nAddress: 12 College Road, Pune\nCertificate No: BLD/2025/0383\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nSanctioned Plan approved by Municipal Corporation\nBuilt up area 8500 sq m\nFloor plan enclosed\nStorey G+4\nReference: APP-0055"
+}

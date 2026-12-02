@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00219",
+  "application_id": "APP-0032",
+  "category": "FACULTY_RECORD",
+  "scenario": "inconsistent_dates",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00219.pdf",
+  "sha256": "8b94b1761fb00668a633c3251b8ace7ced11f5b8a8822f63a915be57ef08142e",
+  "fields": {
+    "institution_name": "Beta College of Engineering",
+    "certificate_number": "FAC/2027/0219",
+    "issue_date": "2027-05-01",
+    "expiry_date": "2026-05-01",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FACULTY RECORD\nName of the Institution: Beta College of Engineering\nAddress: 44 Station Road, Nashik\nCertificate No: FAC/2027/0219\nDate of Issue: 01/05/2027\nValid Up To: 01/05/2026\n\nTeaching Staff List\nProfessor 4, Associate Professor 6, Assistant Professor 8\nStudent Faculty Ratio 1:15\nTotal Faculty: 18\nReference: APP-0032"
+}

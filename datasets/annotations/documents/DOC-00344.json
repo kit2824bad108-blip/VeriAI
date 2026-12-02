@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00344",
+  "application_id": "APP-0050",
+  "category": "FIRE_SAFETY_CERT",
+  "scenario": "inconsistent_dates",
+  "quality_tier": "scan_clean",
+  "file": "datasets/raw/DOC-00344.pdf",
+  "sha256": "ea1a86bb513b213ad5f4cd76531310a02d54bfa1787ff581875bd6f0b9ddd021",
+  "fields": {
+    "institution_name": "Beta College of Engineering",
+    "certificate_number": "FSC/2025/0344",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FIRE SAFETY CERTIFICATE\nName of the Institution: Beta College of Engineering\nAddress: 44 Station Road, Nashik\nCertificate No: FSC/2025/0344\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nNo Objection Certificate\nFire Service Department\nFire fighting installation verified under the National Building Code 2016\nFire extinguisher refill records inspected\nReference: APP-0050"
+}

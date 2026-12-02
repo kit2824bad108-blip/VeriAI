@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "rules": [
+    {
+      "rule_key": "infrastructure_cert_required",
+      "category": "INFRASTRUCTURE_CERT",
+      "title": "Infrastructure certificate is required",
+      "description": "A certificate describing available infrastructure and facilities must be included.",
+      "severity": "WARNING",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {"type": "required_document", "document_category": "INFRASTRUCTURE_CERT"}
+    },
+    {
+      "rule_key": "infrastructure_dates_ordered",
+      "category": "INFRASTRUCTURE_CERT",
+      "title": "Certificate validity must follow its issue date",
+      "description": "The validity date of the infrastructure certificate must be on or after its issue date.",
+      "severity": "CRITICAL",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {
+        "type": "dates_ordered",
+        "document_category": "INFRASTRUCTURE_CERT",
+        "issue_field": "issue_date",
+        "expiry_field": "expiry_date"
+      }
+    },
+    {
+      "rule_key": "affidavit_institution_named",
+      "category": "AFFIDAVIT",
+      "title": "Affidavit must name the applicant institution",
+      "description": "The affidavit must name the institution it is sworn for, so it can be tied to this application.",
+      "severity": "WARNING",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {
+        "type": "required_field",
+        "document_category": "AFFIDAVIT",
+        "field": "institution_name"
+      }
+    }
+  ]
+}

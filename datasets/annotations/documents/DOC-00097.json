@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00097",
+  "application_id": "APP-0014",
+  "category": "FINANCIAL_RECORD",
+  "scenario": "inconsistent_dates",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00097.pdf",
+  "sha256": "3460fd2c38a51c8856e59d1c73ac24df0ce293d49208bd5caafa721d1af27feb",
+  "fields": {
+    "institution_name": "Beta College of Engineering",
+    "certificate_number": "FIN/2025/0097",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 13,
+  "reference_text": "FINANCIAL RECORD\nName of the Institution: Beta College of Engineering\nAddress: 44 Station Road, Nashik\nCertificate No: FIN/2025/0097\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nAudited Balance Sheet\nFinancial Year 2025-26\nChartered Accountant: M/s Rao and Associates\nNet worth Rs 4.5 crore\nStatement of income and expenditure enclosed\nReference: APP-0014"
+}

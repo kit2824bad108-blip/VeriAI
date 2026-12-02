@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00026",
+  "application_id": "APP-0004",
+  "category": "AFFIDAVIT",
+  "scenario": "institution_name_mismatch",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00026.pdf",
+  "sha256": "1621b6d05b36dfb706076dc5ba47ed3bc19235c187b3e98265cb7de1fd555a02",
+  "fields": {
+    "institution_name": "Alpha Institute of Technology",
+    "certificate_number": "AFF/2025/0026",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "AFFIDAVIT\nName of the Institution: Alpha Institute of Technology\nAddress: 203 Industrial Estate, Surat\nCertificate No: AFF/2025/0026\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nI solemnly affirm that the particulars furnished are true to the best of my knowledge\nDeponent: Registrar\nBefore me, Notary Public\nSworn for Alpha Institute of Technology\nReference: APP-0004"
+}

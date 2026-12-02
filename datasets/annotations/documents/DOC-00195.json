@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00195",
+  "application_id": "APP-0028",
+  "category": "AFFIDAVIT",
+  "scenario": "valid",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00195.pdf",
+  "sha256": "ec7de21c09b21ccafe00d3bcd3aa95928f4eb9cc49071043ca80fbfe9f56c2e8",
+  "fields": {
+    "institution_name": "Delta Polytechnic",
+    "certificate_number": "AFF/2025/0195",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "AFFIDAVIT\nName of the Institution: Delta Polytechnic\nAddress: 203 Industrial Estate, Surat\nCertificate No: AFF/2025/0195\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nI solemnly affirm that the particulars furnished are true to the best of my knowledge\nDeponent: Registrar\nBefore me, Notary Public\nSworn for Delta Polytechnic\nReference: APP-0028"
+}

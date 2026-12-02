@@ -1,0 +1,23 @@
+{
+  "application_id": "APP-0021",
+  "scenario": "expired_certificate",
+  "institution_name": "Gamma Institute of Science",
+  "institution_code": "GAMMA-003",
+  "address": "7 University Avenue, Nagpur",
+  "state": "Maharashtra",
+  "application_type": "EXTENSION_OF_APPROVAL",
+  "academic_year": "2026-27",
+  "reference_date": "2026-12-02",
+  "documents": [
+    "DOC-00140",
+    "DOC-00141",
+    "DOC-00142",
+    "DOC-00143",
+    "DOC-00144",
+    "DOC-00145",
+    "DOC-00146"
+  ],
+  "expected_findings": [
+    "compliance.fire_safety_current"
+  ]
+}

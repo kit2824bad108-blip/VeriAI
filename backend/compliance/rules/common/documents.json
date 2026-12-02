@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "rules": [
+    {
+      "rule_key": "affidavit_required",
+      "category": "AFFIDAVIT",
+      "title": "Affidavit of compliance is required",
+      "description": "The application must include a signed and notarised affidavit from the applicant institution.",
+      "severity": "CRITICAL",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {"type": "required_document", "document_category": "AFFIDAVIT"}
+    },
+    {
+      "rule_key": "financial_record_required",
+      "category": "FINANCIAL_RECORD",
+      "title": "Financial record is required",
+      "description": "Audited financial records for the most recent completed financial year must be provided.",
+      "severity": "WARNING",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL", "RENEWAL"],
+      "logic": {"type": "required_document", "document_category": "FINANCIAL_RECORD"}
+    },
+    {
+      "rule_key": "building_record_required",
+      "category": "BUILDING_RECORD",
+      "title": "Building record is required",
+      "description": "Approved building plans or a building completion record must accompany the application.",
+      "severity": "WARNING",
+      "version": "1.0.0",
+      "effective_from": "2024-01-01",
+      "applies_to": ["EXTENSION_OF_APPROVAL", "NEW_APPROVAL"],
+      "logic": {"type": "required_document", "document_category": "BUILDING_RECORD"}
+    }
+  ]
+}

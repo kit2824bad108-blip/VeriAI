@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00243",
+  "application_id": "APP-0035",
+  "category": "BUILDING_RECORD",
+  "scenario": "suspicious_pdf_metadata",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00243.pdf",
+  "sha256": "6a1b00647763ce2b507f915b43b76a55a6703e4e3869dc604a39dc482e50e8b3",
+  "fields": {
+    "institution_name": "Epsilon Institute of Management",
+    "certificate_number": "BLD/2025/0243",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "BUILDING RECORD\nName of the Institution: Epsilon Institute of Management\nAddress: 9 Residency Road, Bengaluru\nCertificate No: BLD/2025/0243\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nSanctioned Plan approved by Municipal Corporation\nBuilt up area 8500 sq m\nFloor plan enclosed\nStorey G+4\nReference: APP-0035"
+}

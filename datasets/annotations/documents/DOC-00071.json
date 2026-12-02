@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00071",
+  "application_id": "APP-0011",
+  "category": "INSTITUTIONAL_REGISTRATION",
+  "scenario": "missing_document",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00071.pdf",
+  "sha256": "92453d6c1e551ed88b7c8487f1a12476d38bd69d716cff4e11a694c8346957d6",
+  "fields": {
+    "institution_name": "Epsilon Institute of Management",
+    "certificate_number": "REG/2025/0071",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "CERTIFICATE OF REGISTRATION\nName of the Institution: Epsilon Institute of Management\nAddress: 9 Residency Road, Bengaluru\nCertificate No: REG/2025/0071\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nRegistrar of Societies\nRegistered under the Societies Registration Act\nPAN: AAATA1234C\nRegistration Number: REG/2025/0001\nReference: APP-0011"
+}

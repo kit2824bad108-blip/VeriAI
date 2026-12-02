@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00105",
+  "application_id": "APP-0015",
+  "category": "BUILDING_RECORD",
+  "scenario": "duplicate_documents",
+  "quality_tier": "scan_clean",
+  "file": "datasets/raw/DOC-00105.pdf",
+  "sha256": "fb5d6b4f44d65586afcc12d1e41505fd9eab1388b19b82030766a55e868a1ffc",
+  "fields": {
+    "institution_name": "Gamma Institute of Science",
+    "certificate_number": "FSC/2025/0099",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": "DOC-00099",
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "FIRE SAFETY CERTIFICATE\nName of the Institution: Gamma Institute of Science\nAddress: 7 University Avenue, Nagpur\nCertificate No: FSC/2025/0099\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nNo Objection Certificate\nFire Service Department\nFire fighting installation verified under the National Building Code 2016\nFire extinguisher refill records inspected\nReference: APP-0015"
+}

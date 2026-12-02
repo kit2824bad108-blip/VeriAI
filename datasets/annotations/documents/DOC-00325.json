@@ -1,0 +1,22 @@
+{
+  "document_id": "DOC-00325",
+  "application_id": "APP-0047",
+  "category": "INFRASTRUCTURE_CERT",
+  "scenario": "missing_document",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00325.pdf",
+  "sha256": "c53f5f6570d45a2068bb357818cbed4b63fb8614c1dbc543abffd8c9bf42d016",
+  "fields": {
+    "institution_name": "Epsilon Institute of Management",
+    "certificate_number": "INF/2025/0325",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31",
+    "faculty_count": "18"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 13,
+  "reference_text": "INFRASTRUCTURE CERTIFICATE\nName of the Institution: Epsilon Institute of Management\nAddress: 9 Residency Road, Bengaluru\nCertificate No: INF/2025/0325\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nLaboratory and Workshop facilities\nLibrary with 12000 volumes\nComputer Centre with 120 systems\nSanctioned intake 360 students\nTotal Faculty: 18\nReference: APP-0047"
+}

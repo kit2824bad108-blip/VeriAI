@@ -1,0 +1,21 @@
+{
+  "document_id": "DOC-00194",
+  "application_id": "APP-0028",
+  "category": "BUILDING_RECORD",
+  "scenario": "valid",
+  "quality_tier": "digital",
+  "file": "datasets/raw/DOC-00194.pdf",
+  "sha256": "8b509fb0ada88c1487a18a7709c9efaecd20da572d274887885dd28bb398a743",
+  "fields": {
+    "institution_name": "Delta Polytechnic",
+    "certificate_number": "BLD/2025/0194",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2027-03-31"
+  },
+  "duplicate_of": null,
+  "tampered": false,
+  "metadata_anomaly": false,
+  "missing_expected": false,
+  "text_lines": 12,
+  "reference_text": "BUILDING RECORD\nName of the Institution: Delta Polytechnic\nAddress: 203 Industrial Estate, Surat\nCertificate No: BLD/2025/0194\nDate of Issue: 12/04/2025\nValid Up To: 31/03/2027\n\nSanctioned Plan approved by Municipal Corporation\nBuilt up area 8500 sq m\nFloor plan enclosed\nStorey G+4\nReference: APP-0028"
+}
